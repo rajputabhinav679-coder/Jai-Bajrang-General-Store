@@ -1,100 +1,301 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Products | Jai Bajrang General Store</title>
 
 <link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 </head>
 
 <body>
 
-<header>
+<!-- Top Bar -->
 
 <div class="top-bar">
-📞 9263747538 | 📍 Ram Janki Market, Sasaram, Bihar
+
+📞 +91 9263747538 &nbsp;&nbsp; | &nbsp;&nbsp;
+📍 Ram Janki Market, Sasaram, Bihar
+
 </div>
+
+<!-- Header -->
+
+<header>
 
 <nav>
 
 <div class="logo">
+
 <img src="images/logo.jpg" alt="Logo">
+
 <h2>Jai Bajrang General Store</h2>
+
 </div>
 
 <ul>
+
 <li><a href="index.html">Home</a></li>
-<li><a href="products.html">Products</a></li>
-<li><a href="#contact">Contact</a></li>
+
+<li><a href="products.html" class="active">Products</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
 </ul>
+
+<div class="cart-icon">
+
+🛒 Cart (<span id="cart-count">0</span>)
+
+</div>
 
 </nav>
 
 </header>
 
-<section>
+<!-- Search -->
+
+<section class="search-section">
+
+<input
+type="text"
+id="searchBox"
+placeholder="🔍 Search Products...">
+
+</section>
+
+<!-- Offer -->
+
+<section class="offer">
+
+<h2>🎉 Today's Offer 🎉</h2>
+
+<p>₹5000 से अधिक खरीदारी पर 5% तक की छूट।</p>
+
+</section>
+
+<!-- Products -->
+
+<section class="products-section">
 
 <h2>Our Products</h2>
 
 <div class="product-grid">
-
+    <!-- Product 1 -->
 <div class="card">
-<img src="images/Grocery.jpg" alt="">
+<img src="images/Grocery.jpg" alt="Aashirvaad Atta">
+<span class="discount">5% OFF</span>
+
 <h3>Aashirvaad Atta</h3>
-<p>₹350</p>
-<button class="add-cart">Add to Cart</button>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p class="price">
+<del>₹370</del> ₹350
+</p>
+
+<button class="wishlist"
+onclick="addToWishlist('Aashirvaad Atta')">
+❤️
+</button>
+
+<button class="add-cart"
+onclick="addToCart('Aashirvaad Atta',350,'images/Grocery.jpg')">
+🛒 Add to Cart
+</button>
 </div>
 
+<!-- Product 2 -->
 <div class="card">
-<img src="images/snacks.jpg" alt="">
+<img src="images/snacks.jpg" alt="Parle-G">
+
+<span class="discount">10% OFF</span>
+
 <h3>Parle-G Biscuits</h3>
-<p>₹10</p>
-<button class="add-cart">Add to Cart</button>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p class="price">
+<del>₹12</del> ₹10
+</p>
+
+<button class="wishlist"
+onclick="addToWishlist('Parle-G Biscuits')">
+❤️
+</button>
+
+<button class="add-cart"
+onclick="addToCart('Parle-G Biscuits',10,'images/snacks.jpg')">
+🛒 Add to Cart
+</button>
 </div>
 
+<!-- Product 3 -->
 <div class="card">
-<img src="images/drinks.jpg" alt="">
+<img src="images/drinks.jpg" alt="Coca-Cola">
+
+<span class="discount">15% OFF</span>
+
 <h3>Coca-Cola</h3>
-<p>₹40</p>
-<button class="add-cart">Add to Cart</button>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p class="price">
+<del>₹45</del> ₹40
+</p>
+
+<button class="wishlist"
+onclick="addToWishlist('Coca-Cola')">
+❤️
+</button>
+
+<button class="add-cart"
+onclick="addToCart('Coca-Cola',40,'images/drinks.jpg')">
+🛒 Add to Cart
+</button>
 </div>
 
+<!-- Product 4 -->
 <div class="card">
-<img src="images/personal-care.jpg" alt="">
+<img src="images/personal-care.jpg" alt="Lux Soap">
+
+<span class="discount">8% OFF</span>
+
 <h3>Lux Soap</h3>
-<p>₹35</p>
-<button class="add-cart">Add to Cart</button>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p class="price">
+<del>₹40</del> ₹35
+</p>
+
+<button class="wishlist"
+onclick="addToWishlist('Lux Soap')">
+❤️
+</button>
+
+<button class="add-cart"
+onclick="addToCart('Lux Soap',35,'images/personal-care.jpg')">
+🛒 Add to Cart
+</button>
 </div>
 
+<!-- Product 5 -->
 <div class="card">
-<img src="images/household.jpg" alt="">
+<img src="images/household.jpg" alt="Surf Excel">
+
+<span class="discount">12% OFF</span>
+
 <h3>Surf Excel</h3>
-<p>₹120</p>
-<button class="add-cart">Add to Cart</button>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p class="price">
+<del>₹140</del> ₹120
+</p>
+
+<button class="wishlist"
+onclick="addToWishlist('Surf Excel')">
+❤️
+</button>
+
+<button class="add-cart"
+onclick="addToCart('Surf Excel',120,'images/household.jpg')">
+🛒 Add to Cart
+</button>
 </div>
 
+<!-- Product 6 -->
 <div class="card">
-<img src="images/stationery.jpg" alt="">
+<img src="images/stationery.jpg" alt="Notebook">
+
+<span class="discount">5% OFF</span>
+
 <h3>Notebook</h3>
-<p>₹50</p>
-<button class="add-cart">Add to Cart</button>
+
+<div class="rating">⭐⭐⭐⭐⭐</div>
+
+<p class="price">
+<del>₹55</del> ₹50
+</p>
+
+<button class="wishlist"
+onclick="addToWishlist('Notebook')">
+❤️
+</button>
+
+<button class="add-cart"
+onclick="addToCart('Notebook',50,'images/stationery.jpg')">
+🛒 Add to Cart
+</button>
 </div>
+
+</div>
+</section>
+<!-- =========================
+Shopping Cart
+========================= -->
+
+<section id="cart">
+
+<h2>🛒 Shopping Cart</h2>
+
+<div class="cart-box">
+
+<ul id="cart-items"></ul>
+
+<hr>
+
+<p><strong>Subtotal :</strong> ₹<span id="subtotal">0</span></p>
+
+<p><strong>Delivery Charge :</strong> ₹<span id="delivery">40</span></p>
+
+<p><strong>Discount :</strong> ₹<span id="discount">0</span></p>
+
+<h3>Total : ₹<span id="total-price">0</span></h3>
+
+<input
+type="text"
+id="coupon"
+placeholder="Enter Coupon Code">
+
+<button class="apply-btn"
+onclick="applyCoupon()">
+🎁 Apply Coupon
+</button>
+
+<br><br>
+
+<button class="checkout-btn"
+onclick="checkout()">
+✅ Checkout
+</button>
+
+<button class="clear-btn"
+onclick="clearCart()">
+🗑 Clear Cart
+</button>
 
 </div>
 
 </section>
 
-<footer>
+<!-- Wishlist -->
 
-<h3>Jai Bajrang General Store</h3>
+<section id="wishlist">
 
-<p>© 2026 All Rights Reserved.</p>
+<h2>❤️ Wishlist</h2>
 
-</footer>
+<ul id="wishlist-items"></ul>
 
-<script src="script.js"></script>
-
-</body>
-</html>
+</section>
